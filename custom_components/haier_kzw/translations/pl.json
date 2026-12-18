@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Haier SmartAir2 (KZW-W002)",
+        "description": "Podaj adres IP modułu Wi-Fi Haier. Najpierw sparuj moduł w aplikacji Haier smartAir2, żeby połączył się z Twoim Wi-Fi, i przypisz mu stały adres w routerze.",
+        "data": { "host": "Adres IP" }
+      }
+    },
+    "error": { "cannot_connect": "Moduł nie odpowiada na TCP 56800. Sprawdź adres i czy klima ma zasilanie." },
+    "abort": { "already_configured": "Ten moduł jest już dodany." }
+  },
+  "entity": {
+    "climate": {
+      "klima": {
+        "state_attributes": {
+          "swing_mode": { "state": { "off": "Wył.", "vertical": "Góra–dół", "max_down": "Maks w dół" } }
+        }
+      }
+    }
+  }
+}

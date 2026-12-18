@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Haier SmartAir2 (KZW-W002)",
+        "description": "Enter the IP address of the Haier Wi-Fi dongle. Pair the dongle in the Haier smartAir2 app first so it joins your Wi-Fi, and give it a fixed address in your router.",
+        "data": { "host": "IP address" }
+      }
+    },
+    "error": { "cannot_connect": "No answer from the dongle on TCP 56800. Check the address and that the AC is powered." },
+    "abort": { "already_configured": "This dongle is already set up." }
+  },
+  "entity": {
+    "climate": {
+      "klima": {
+        "state_attributes": {
+          "swing_mode": { "state": { "off": "Off", "vertical": "Up–down", "max_down": "Fully down" } }
+        }
+      }
+    }
+  }
+}

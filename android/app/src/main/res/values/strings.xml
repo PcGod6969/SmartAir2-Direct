@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartAir2 Direct</string>
+
+    <!-- status line -->
+    <string name="connecting">Connecting…</string>
+    <string name="connecting_to">Connecting: %s…</string>
+    <string name="connected">Connected • %s</string>
+    <string name="no_connection">No connection: %s (tap to change)</string>
+    <string name="ac_not_responding">%s • the AC is not answering the module</string>
+    <string name="send_failed">Couldn\'t send: %s</string>
+    <string name="setup_needed">Dongle address not set (tap to set)</string>
+    <string name="searching_dongle">Searching the network for the Haier dongle…</string>
+    <string name="label_haier">Haier dongle • %s</string>
+    <string name="label_esp">ESPHome • %s</string>
+
+    <!-- main screen -->
+    <string name="room_temperature">room temperature</string>
+    <string name="turn_on">Turn on</string>
+    <string name="turn_off">Turn off</string>
+    <string name="fan_only">Fan only</string>
+    <string name="mode">Mode</string>
+    <string name="mode_auto">Auto</string>
+    <string name="mode_cool">Cool</string>
+    <string name="mode_heat">Heat</string>
+    <string name="mode_dry">Dry</string>
+    <string name="mode_fan">Fan</string>
+    <string name="target_temperature">Target temperature</string>
+    <string name="fan_speed">Fan speed</string>
+    <string name="fan_auto">Auto</string>
+    <string name="fan_low">Low</string>
+    <string name="fan_medium">Medium</string>
+    <string name="fan_high">High</string>
+    <string name="louver">Louver</string>
+    <string name="swing_off">Off</string>
+    <string name="swing_vertical">Up–down</string>
+    <string name="swing_down">Fully down</string>
+
+    <!-- off timer -->
+    <string name="off_timer">Off timer</string>
+    <string name="cancel">Cancel</string>
+    <string name="timer_custom">Custom</string>
+    <string name="timer_not_set">Not set</string>
+    <string name="timer_at">Turns off at %1$s (%2$s)</string>
+    <string name="timer_now">now</string>
+    <string name="timer_in_s">in %d s</string>
+    <string name="timer_in_min">in %d min</string>
+    <string name="timer_in_h_min">in %1$d h %2$d min</string>
+    <string name="timer_ac_off">The AC is off, so there is nothing to time.</string>
+    <string name="timer_dialog_title">Turn off in (minutes)</string>
+    <string name="minutes">minutes</string>
+    <string name="set">Set</string>
+    <string name="ok">OK</string>
+    <string name="timer_channel">Off timer</string>
+    <string name="timer_done">AC turned off by the timer</string>
+    <string name="timer_failed">Timer couldn\'t turn the AC off (%s)</string>
+
+    <!-- usage history -->
+    <string name="history">Usage history</string>
+    <string name="range_24h">24 h</string>
+    <string name="range_month">Month</string>
+    <string name="range_year">Year</string>
+    <string name="loading">Loading…</string>
+    <string name="history_failed">Couldn\'t load the history</string>
+    <string name="tap_bar">Tap a bar to see details</string>
+    <string name="running_for">Running: %s</string>
+    <string name="period_24h">in the last 24 hours</string>
+    <string name="period_30d">in the last 30 days</string>
+    <string name="period_12m">in the last 12 months</string>
+    <string name="period_hint">%s • tap a bar to see details</string>
+    <string name="bucket_off">off</string>
+    <string name="tracker_channel">Usage history logging</string>
+    <string name="tracker_text">Recording usage history</string>
+
+    <!-- settings -->
+    <string name="settings">Settings</string>
+    <string name="connection">Connection</string>
+    <string name="backend_haier">Haier dongle (KZW-W002)</string>
+    <string name="backend_esp">ESPHome device</string>
+    <string name="haier_address">Haier dongle IP address</string>
+    <string name="esp_address">ESPHome device address</string>
+    <string name="find_dongle">Find on network</string>
+    <string name="searching">Searching…</string>
+    <string name="dongle_found">Found the dongle at %s</string>
+    <string name="dongle_not_found">No dongle found. It must be paired in the Haier smartAir2 app first and be on the same Wi-Fi as this phone.</string>
+    <string name="ip_hint">IP address, e.g. from your router</string>
+    <string name="save">Save</string>
+</resources>

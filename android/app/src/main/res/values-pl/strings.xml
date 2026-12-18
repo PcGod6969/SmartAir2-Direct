@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Klima</string>
+
+    <!-- pasek stanu -->
+    <string name="connecting">Łączenie…</string>
+    <string name="connecting_to">Łączenie: %s…</string>
+    <string name="connected">Połączono • %s</string>
+    <string name="no_connection">Brak połączenia: %s (dotknij, aby zmienić)</string>
+    <string name="ac_not_responding">%s • klima nie odpowiada modułowi</string>
+    <string name="send_failed">Nie udało się wysłać: %s</string>
+    <string name="setup_needed">Nie ustawiono adresu modułu (dotknij)</string>
+    <string name="searching_dongle">Szukam modułu Haier w sieci…</string>
+    <string name="label_haier">Moduł Haier • %s</string>
+    <string name="label_esp">ESPHome • %s</string>
+
+    <!-- ekran główny -->
+    <string name="room_temperature">temperatura w pokoju</string>
+    <string name="turn_on">Włącz</string>
+    <string name="turn_off">Wyłącz</string>
+    <string name="fan_only">Tylko wentylacja</string>
+    <string name="mode">Tryb</string>
+    <string name="mode_auto">Auto</string>
+    <string name="mode_cool">Chłodzenie</string>
+    <string name="mode_heat">Grzanie</string>
+    <string name="mode_dry">Osuszanie</string>
+    <string name="mode_fan">Wentylacja</string>
+    <string name="target_temperature">Temperatura zadana</string>
+    <string name="fan_speed">Prędkość wentylatora</string>
+    <string name="fan_auto">Auto</string>
+    <string name="fan_low">Niski</string>
+    <string name="fan_medium">Średni</string>
+    <string name="fan_high">Wysoki</string>
+    <string name="louver">Ruch żaluzji</string>
+    <string name="swing_off">Wył.</string>
+    <string name="swing_vertical">Góra–dół</string>
+    <string name="swing_down">Maks w dół</string>
+
+    <!-- timer wyłączenia -->
+    <string name="off_timer">Timer wyłączenia</string>
+    <string name="cancel">Anuluj</string>
+    <string name="timer_custom">Inny</string>
+    <string name="timer_not_set">Wyłączony</string>
+    <string name="timer_at">Wyłączy się o %1$s (%2$s)</string>
+    <string name="timer_now">teraz</string>
+    <string name="timer_in_s">za %d s</string>
+    <string name="timer_in_min">za %d min</string>
+    <string name="timer_in_h_min">za %1$d h %2$d min</string>
+    <string name="timer_ac_off">Klima jest wyłączona – timer nie jest potrzebny.</string>
+    <string name="timer_dialog_title">Wyłącz za (minuty)</string>
+    <string name="minutes">minuty</string>
+    <string name="set">Ustaw</string>
+    <string name="ok">OK</string>
+    <string name="timer_channel">Timer wyłączenia</string>
+    <string name="timer_done">Klima wyłączona przez timer</string>
+    <string name="timer_failed">Timer: nie udało się wyłączyć klimy (%s)</string>
+
+    <!-- historia pracy -->
+    <string name="history">Historia pracy</string>
+    <string name="range_24h">24 h</string>
+    <string name="range_month">Miesiąc</string>
+    <string name="range_year">Rok</string>
+    <string name="loading">Wczytywanie…</string>
+    <string name="history_failed">Nie udało się pobrać historii</string>
+    <string name="tap_bar">Dotknij słupka, aby zobaczyć szczegóły</string>
+    <string name="running_for">Praca: %s</string>
+    <string name="period_24h">w ciągu ostatnich 24 h</string>
+    <string name="period_30d">w ciągu ostatnich 30 dni</string>
+    <string name="period_12m">w ciągu ostatnich 12 miesięcy</string>
+    <string name="period_hint">%s • dotknij słupka, aby zobaczyć szczegóły</string>
+    <string name="bucket_off">wyłączona</string>
+    <string name="tracker_channel">Zapis historii klimy</string>
+    <string name="tracker_text">Zapisywanie historii pracy</string>
+
+    <!-- ustawienia -->
+    <string name="settings">Ustawienia</string>
+    <string name="connection">Połączenie z klimą</string>
+    <string name="backend_haier">Moduł Haier KZW-W002</string>
+    <string name="backend_esp">Moduł ESPHome</string>
+    <string name="haier_address">Adres IP modułu Haier</string>
+    <string name="esp_address">Adres modułu ESPHome</string>
+    <string name="find_dongle">Szukaj w sieci</string>
+    <string name="searching">Szukam…</string>
+    <string name="dongle_found">Znaleziono moduł: %s</string>
+    <string name="dongle_not_found">Nie znaleziono modułu. Najpierw sparuj go w aplikacji Haier smartAir2; telefon musi być w tej samej sieci Wi-Fi.</string>
+    <string name="ip_hint">Adres IP, np. z routera</string>
+    <string name="save">Zapisz</string>
+</resources>

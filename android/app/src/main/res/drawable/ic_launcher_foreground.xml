@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wall-mounted AC unit with three air streams; drawn inside the 66 dp adaptive-icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M32,33 H76 A6,6 0 0 1 82,39 V51 A6,6 0 0 1 76,57 H32 A6,6 0 0 1 26,51 V39 A6,6 0 0 1 32,33 Z" />
+    <path android:fillColor="#2B7DE9" android:pathData="M34,49 H74 V52 H34 Z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3.5" android:strokeLineCap="round"
+        android:pathData="M41,63 Q37,69 41,75 M54,63 Q50,69 54,75 M67,63 Q63,69 67,75" />
+</vector>
